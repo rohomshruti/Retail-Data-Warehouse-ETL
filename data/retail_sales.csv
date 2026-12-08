@@ -1,0 +1,151 @@
+order_id,order_date,customer_id,product_id,product_name,category,quantity,unit_price,region
+ORD001,2026-01-29,C101,P111,Headphones,Accessories,5,1800,South
+ORD002,2026-02-05,C124,P104,Monitor,Electronics,2,12000,Central
+ORD003,2026-06-01,C114,P102,Mouse,Accessories,1,500,North
+ORD004,2026-02-25,C108,P102,Mouse,Accessories,9,500,Central
+ORD005,2026-05-24,C107,P101,Laptop,Electronics,9,55000,West
+ORD006,2026-04-25,C119,P104,Monitor,Electronics,5,12000,North
+ORD007,2026-02-10,C123,P113,Desk Lamp,Electronics,7,900,East
+ORD008,2026-02-09,C107,P105,Office Chair,Furniture,6,6500,North
+ORD009,2026-04-08,C104,P102,Mouse,Accessories,6,500,East
+ORD010,2026-03-09,,P110,Pen,Stationery,1,10,West
+ORD011,2026-02-01,C130,P109,Notebook,Stationery,7,50,North
+ORD012,2026-03-17,C127,P109,Notebook,Stationery,10,50,East
+ORD013,2026-02-19,C123,P110,Pen,Stationery,2,10,North
+ORD014,2026-02-28,C125,P111,Headphones,Accessories,5,1800,North
+ORD015,2026-03-01,C128,P114,File Folder,Stationery,2,30,West
+ORD016,2026-04-27,C121,P105,Office Chair,Furniture,6,6500,South
+ORD017,2026-04-01,C107,P106,USB Cable,Accessories,5,150,North
+ORD018,2026-06-12,C106,P110,Pen,Stationery,9,10,South
+ORD019,2026-04-29,C113,P103,Keyboard,Accessories,5,1200,Central
+ORD020,2026-06-25,C111,P104,Monitor,Electronics,-2,12000,South
+ORD021,2026-01-09,C126,P114,File Folder,Stationery,6,30,West
+ORD022,2026-01-17,C107,P105,Office Chair,Furniture,10,6500,East
+ORD023,2026-06-17,C116,P104,Monitor,Electronics,7,12000,West
+ORD024,2026-03-09,C105,P103,Keyboard,Accessories,4,1200,Central
+ORD025,2026-03-09,C124,P109,Notebook,Stationery,10,50,West
+ORD026,2026-05-30,C113,P115,Webcam,Electronics,6,2500,South
+ORD027,2026-05-11,C116,P103,Keyboard,Accessories,2,1200,North
+ORD028,2026-01-29,C105,P114,File Folder,Stationery,3,30,West
+ORD029,2026-01-17,C113,P110,Pen,Stationery,7,10,Central
+ORD030,2026-05-16,C109,P108,Desk,Furniture,9,0,North
+ORD031,2026-01-30,C122,P111,Headphones,Accessories,9,1800,East
+ORD032,2026-06-14,C111,P113,Desk Lamp,Electronics,2,900,East
+ORD033,2026-02-10,C115,P107,Printer,Electronics,1,9500,East
+ORD034,2026-02-15,C117,P109,Notebook,Stationery,2,50,East
+ORD035,2026-06-13,C117,P114,File Folder,Stationery,10,30,South
+ORD036,2026-04-06,C125,P103,Keyboard,Accessories,3,1200,Central
+ORD037,2026-05-16,C130,P113,Desk Lamp,Electronics,1,900,Central
+ORD038,2026-05-06,C101,P106,USB Cable,Accessories,2,150,East
+ORD039,2026-03-20,C108,P115,Webcam,Electronics,1,2500,South
+ORD040,2026-05-26,C103,P115,Webcam, Electronics ,2,2500,West
+ORD041,2026-01-18,C125,P114,File Folder,Stationery,9,30,South
+ORD042,2026-06-18,C116,P103,Keyboard,Accessories,9,1200,South
+ORD043,2026-05-16,C128,P105,Office Chair,Furniture,10,6500,West
+ORD044,2026-05-19,C125,P104,Monitor,Electronics,4,12000,East
+ORD045,2026-06-21,C121,P107,Printer,Electronics,6,9500,West
+ORD046,2026-05-13,C115,P115,Webcam,Electronics,2,2500,South
+ORD047,2026-01-17,C111,P104,Monitor,Electronics,1,12000,Central
+ORD048,2026-02-28,C119,P109,Notebook,Stationery,4,50,North
+ORD049,2026-06-11,C102,P102,Mouse,Accessories,4,500,North
+ORD050,invalid-date,C128,P115,Webcam,Electronics,6,2500,North
+ORD051,2026-03-02,C109,P109,Notebook,Stationery,8,50,South
+ORD052,2026-02-03,C124,P109,Notebook,Stationery,10,50,Central
+ORD053,2026-03-04,C126,P108,Desk,Furniture,8,8000,West
+ORD054,2026-01-25,C104,P104,Monitor,Electronics,7,12000,East
+ORD055,2026-04-16,C115,P107,Printer,Electronics,1,9500,North
+ORD056,2026-04-14,C124,P101,Laptop,Electronics,6,55000,North
+ORD057,2026-02-19,C107,P104,Monitor,Electronics,9,12000,West
+ORD058,2026-04-19,C106,P103,Keyboard,Accessories,5,1200,West
+ORD059,2026-01-20,C115,P104,Monitor,Electronics,9,12000,North
+ORD060,2026-06-16,C118,P101,Laptop,Electronics,1,55000,North
+ORD061,2026-03-02,C106,P115,Webcam,Electronics,7,2500,West
+ORD062,2026-02-24,C128,P108,Desk,Furniture,7,8000,North
+ORD063,2026-04-08,C101,P103,Keyboard,Accessories,7,1200,East
+ORD064,2026-04-27,C110,P115,Webcam,Electronics,7,2500,Central
+ORD065,2026-05-05,C105,P111,Headphones,Accessories,4,1800,East
+ORD066,2026-01-15,C119,P104,Monitor,Electronics,9,12000,North
+ORD067,2026-03-22,C102,P112,Bookshelf,Furniture,1,4500,Central
+ORD068,2026-05-09,C130,P108,Desk,Furniture,9,8000,South
+ORD069,2026-05-11,C103,P101,Laptop,Electronics,3,55000,North
+ORD070,2026-01-18,C122,P110,Pen,Stationery,4,10,West
+ORD071,2026-05-26,C108,P102,Mouse,Accessories,10,500,Central
+ORD072,2026-06-08,C103,P101,Laptop,Electronics,7,55000,Central
+ORD073,2026-05-14,C111,P110,Pen,Stationery,5,10,South
+ORD074,2026-03-22,C108,P111,Headphones,Accessories,5,1800,West
+ORD075,2026-06-21,C121,P103,Keyboard,Accessories,5,1200,West
+ORD076,2026-01-19,C101,P106,USB Cable,Accessories,8,150,Central
+ORD077,2026-01-26,C103,P110,Pen,Stationery,9,10,South
+ORD078,2026-03-09,C105,P109,Notebook,Stationery,6,50,North
+ORD079,2026-03-04,C112,P115,Webcam,Electronics,5,2500,South
+ORD080,2026-05-20,C123,P108,Desk,Furniture,5,8000,Central
+ORD081,2026-06-17,C117,P113,Desk Lamp,Electronics,1,900,Central
+ORD082,2026-06-19,C104,P105,Office Chair,Furniture,3,6500,East
+ORD083,2026-01-28,C124,P102,Mouse,Accessories,9,500,South
+ORD084,2026-03-14,C120,P105,Office Chair,Furniture,4,6500,East
+ORD085,2026-06-25,C121,P104,Monitor,Electronics,5,12000,Central
+ORD086,2026-03-06,C129,P108,Desk,Furniture,1,8000,North
+ORD087,2026-04-19,C127,P111,Headphones,Accessories,5,1800,North
+ORD088,2026-03-27,C125,P101,Laptop,Electronics,3,55000,East
+ORD089,2026-04-24,C118,P103,Keyboard,Accessories,7,1200,Central
+ORD090,2026-01-29,C103,P101,Laptop,Electronics,3,55000,Central
+ORD091,2026-04-05,C119,P101,Laptop,Electronics,9,55000,South
+ORD092,2026-02-02,C102,P107,Printer,Electronics,5,9500,East
+ORD093,2026-01-11,C129,P115,Webcam,Electronics,6,2500,South
+ORD094,2026-03-05,C122,P111,Headphones,Accessories,2,1800,East
+ORD095,2026-05-24,C129,P113,Desk Lamp,Electronics,7,900,Central
+ORD096,2026-02-09,C130,P112,Bookshelf,Furniture,4,4500,South
+ORD097,2026-02-15,C129,P113,Desk Lamp,Electronics,7,900,North
+ORD098,2026-03-27,C126,P103,Keyboard,Accessories,7,1200,South
+ORD099,2026-02-10,C126,P105,Office Chair,Furniture,2,6500,West
+ORD100,2026-01-10,C128,P114,File Folder,Stationery,8,30,South
+ORD101,2026-04-28,C112,P104,Monitor,Electronics,5,12000,South
+ORD102,2026-01-07,C122,P104,Monitor,Electronics,4,12000,West
+ORD103,2026-03-13,C128,P106,USB Cable,Accessories,2,150,East
+ORD104,2026-06-14,C117,P106,USB Cable,Accessories,7,150,Central
+ORD105,2026-01-08,C104,P106,USB Cable,Accessories,5,150,South
+ORD106,2026-03-09,C102,P110,Pen,Stationery,2,10,Central
+ORD107,2026-03-30,C124,P107,Printer,Electronics,6,9500,West
+ORD108,2026-05-11,C104,P110,Pen,Stationery,7,10,Central
+ORD109,2026-03-07,C102,P104,Monitor,Electronics,7,12000,North
+ORD110,2026-05-18,C122,P109,Notebook,Stationery,4,50,East
+ORD111,2026-01-18,C122,P107,Printer,Electronics,6,9500,Central
+ORD112,2026-06-19,C128,P106,USB Cable,Accessories,2,150,East
+ORD113,2026-03-21,C122,P109,Notebook,Stationery,7,50,East
+ORD114,2026-06-28,C110,P107,Printer,Electronics,9,9500,South
+ORD115,2026-04-18,C122,P104,Monitor,Electronics,7,12000,South
+ORD116,2026-05-26,C110,P110,Pen,Stationery,7,10,Central
+ORD117,2026-01-01,C110,P114,File Folder,Stationery,5,30,South
+ORD118,2026-05-29,C120,P107,Printer,Electronics,6,9500,West
+ORD119,2026-04-24,C122,P108,Desk,Furniture,4,8000,Central
+ORD120,2026-02-13,C122,P108,Desk,Furniture,2,8000,East
+ORD121,2026-06-19,C121,P109,Notebook,Stationery,10,50,East
+ORD122,2026-03-02,C122,P102,Mouse,Accessories,5,500,South
+ORD123,2026-02-20,C105,P113,Desk Lamp,Electronics,1,900,North
+ORD124,2026-05-02,C120,P104,Monitor,Electronics,2,12000,West
+ORD125,2026-06-11,C119,P107,Printer,Electronics,4,9500,West
+ORD126,2026-04-13,C108,P108,Desk,Furniture,3,8000,North
+ORD127,2026-01-28,C125,P115,Webcam,Electronics,7,2500,South
+ORD128,2026-06-28,C117,P103,Keyboard,Accessories,8,1200,North
+ORD129,2026-03-05,C130,P109,Notebook,Stationery,2,50,West
+ORD130,2026-04-29,C122,P103,Keyboard,Accessories,9,1200,Central
+ORD131,2026-03-23,C125,P110,Pen,Stationery,8,10,Central
+ORD132,2026-05-10,C114,P114,File Folder,Stationery,9,30,West
+ORD133,2026-02-10,C124,P115,Webcam,Electronics,8,2500,West
+ORD134,2026-03-05,C127,P105,Office Chair,Furniture,5,6500,Central
+ORD135,2026-06-10,C108,P108,Desk,Furniture,5,8000,West
+ORD136,2026-03-15,C108,P102,Mouse,Accessories,5,500,East
+ORD137,2026-05-19,C103,P106,USB Cable,Accessories,3,150,South
+ORD138,2026-04-09,C123,P104,Monitor,Electronics,3,12000,South
+ORD139,2026-04-17,C114,P102,Mouse,Accessories,6,500,Central
+ORD140,2026-04-17,C102,P108,Desk,Furniture,4,8000,West
+ORD141,2026-05-30,C123,P107,Printer,Electronics,1,9500,Central
+ORD142,2026-05-03,C101,P107,Printer,Electronics,6,9500,East
+ORD143,2026-04-10,C128,P113,Desk Lamp,Electronics,7,900,Central
+ORD144,2026-05-20,C126,P112,Bookshelf,Furniture,10,4500,South
+ORD145,2026-02-26,C109,P108,Desk,Furniture,7,8000,West
+ORD146,2026-04-10,C111,P101,Laptop,Electronics,7,55000,South
+ORD147,2026-04-30,C130,P114,File Folder,Stationery,3,30,Central
+ORD148,2026-01-07,C130,P109,Notebook,Stationery,7,50,Central
+ORD149,2026-06-19,C101,P110,Pen,Stationery,2,10,West
+ORD149,2026-06-19,C101,P110,Pen,Stationery,2,10,West
